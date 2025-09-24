@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script
+      src="https://kit.fontawesome.com/cd325d4371.js"
+      crossorigin="anonymous"
+    ></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+      }
+      body {
+        transition: background 0.4s, color 0.4s;
+      }
+      .hero {
+        height: 100vh;
+        width: 100%;
+        background: #edf2fc;
+        font-family: sans-serif;
+        position: relative;
+        transition: background 0.4s;
+      }
+      nav {
+        width: 84%;
+        margin: auto;
+        padding: 20px 0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .logo {
+        width: 90px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      nav ul li {
+        display: inline-block;
+        list-style: none;
+        margin: 2px 10px;
+      }
+      nav ul li a {
+        text-decoration: none;
+        color: #606163;
+        transition: color 0.3s;
+      }
+      nav ul li a:hover {
+        color: #ff4321;
+      }
+      .dark nav ul li a {
+        color: #dcdcdc;
+      }
+      .dark nav ul li a:hover {
+        color: #ff4321;
+      }
+      .info {
+        margin-left: 5%;
+        margin-top: 6%;
+        opacity: 0;
+        transform: translateY(30px);
+        animation: fadeInUp 1s ease forwards;
+      }
+      @keyframes fadeInUp {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .info h1 {
+        font-size: 70px;
+        color: #212121;
+        margin-bottom: 20px;
+        transition: color 0.3s;
+      }
+      span {
+        color: #ff4321;
+      }
+      .info p {
+        color: #606163;
+        line-height: 22px;
+        transition: color 0.3s;
+      }
+
+      .info a {
+        background: #000000;
+        padding: 10px 18px;
+        text-decoration: none;
+        color: #a39292;
+        display: inline-block;
+        margin: 30px 0;
+        border-radius: 5px;
+        transition: background 0.3s, color 0.3s;
+      }
+      .info a:hover {
+        color: #ffffff;
+      }
+      .dark .info h1,
+      .dark .info p {
+        color: #e6e6e6;
+      }
+      .dark .info a {
+        background: #f0f0f0;
+        color: #212121;
+      }
+      .dark .info a:hover {
+        background: #ff4321;
+        color: #fff;
+      }
+
+      .img-box {
+        width: 45%;
+        height: 80%;
+        position: absolute;
+        bottom: 0;
+        right: 100px;
+      }
+      .img-box img {
+        height: 100%;
+        position: absolute;
+        left: 50%;
+        bottom: 0;
+        transform: translateX(-50%);
+        transition: bottom 1s, left 1s;
+      }
+      .img-box:hover .back-img {
+        bottom: 40px;
+      }
+      .img-box .back-img {
+        bottom: 90px;
+      }
+      .img-box .main-img {
+        height: 50%;
+        left: 90%;
+      }
+      .img-box:hover .main-img {
+        left: 54%;
+      }
+
+      .social-links {
+        margin-left: 5%;
+        margin-top: 100px;
+      }
+      .social-links a {
+        font-size: 30px;
+        color: #606163;
+        margin-right: 20px;
+        transition: color 0.3s;
+      }
+      .social-links a:hover {
+        color: #ff4321;
+      }
+      .dark .social-links a {
+        color: #dcdcdc;
+      }
+      .dark .social-links a:hover {
+        color: #e01111;
+      }
+      /* Dark Mode */
+      .dark .hero {
+        background: #121212;
+      }
+
+      /* Toggle button */
+      .toggle-btn {
+        border: none;
+        background: #212121;
+        color: #fff;
+        padding: 8px 15px;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background 0.3s, color 0.3s;
+      }
+      .dark .toggle-btn {
+        background: #f0f0f0;
+        color: #000;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="hero">
+      <nav>
+        <img id="logo" src="1-removebg-preview.png" class="logo" alt="Logo" />
+        <ul>
+          <li><a href="#">HOME</a></li>
+          <li><a href="#">ABOUT</a></li>
+          <li><a href="#">PORTFOLIO</a></li>
+          <li><a href="#">SERVICES</a></li>
+          <li><a href="#">HIRE ME</a></li>
+        </ul>
+        <button id="toggleBtn" class="toggle-btn" onclick="toggleDark()">
+          🌙 Dark
+        </button>
+      </nav>
+      <div class="info">
+        <h1>I'm <span>Amanuel</span>M.</h1>
+        <p>
+          iam a web developer and designer with x yrs i worked in a lot of
+          companies <br />also online platforms like fiver upwork
+        </p>
+        <a href="">More about me</a>
+      </div>
+      <div class="img-box">
+        <img
+          src="piclumen-1749486538453-removebg-preview.png"
+          alt=""
+          class="back-img"
+        />
+        <img src="leaves.png" alt="" class="main-img" />
+      </div>
+      <div class="social-links">
+        <a href=""> <i class="fab fa-linkedin-in"></i></a>
+        <a href=""> <i class="fab fa-behance"></i></a>
+        <a href=""> <i class="fab fa-dribbble"></i></a>
+      </div>
+    </div>
+
+    <script>
+      const body = document.body;
+      const toggleBtn = document.getElementById("toggleBtn");
+      const logo = document.getElementById("logo");
+
+      function toggleDark() {
+        body.classList.toggle("dark");
+
+        if (body.classList.contains("dark")) {
+          toggleBtn.textContent = "☀️ Light";
+          logo.src = "2-removebg-preview.png"; // your dark mode logo
+        } else {
+          toggleBtn.textContent = "🌙 Dark";
+          logo.src = "1-removebg-preview.png"; // your light mode logo
+        }
+      }
+    </script>
+  </body>
+</html>

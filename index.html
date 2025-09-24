@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>iPod Phone Size</title>
+    <script
+      src="https://kit.fontawesome.com/cd325d4371.js"
+      crossorigin="anonymous"
+    ></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        background: #222;
+      }
+
+      /* Phone Frame */
+      .phone {
+        width: 375px; /* iPhone X / iPod touch width */
+        height: 667px; /* iPhone 8 / iPod touch height */
+        background: white;
+        border: 12px solid #000;
+        border-radius: 30px;
+        overflow: hidden;
+        box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+      }
+
+      .hero {
+        height: 100%;
+        width: 100%;
+        background: #edf2fc;
+        font-family: sans-serif;
+        position: relative;
+        overflow: hidden;
+      }
+
+      nav {
+        width: 84%;
+        margin: auto;
+        padding: 15px 0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .logo {
+        width: 70px;
+        cursor: pointer;
+      }
+
+      nav ul li {
+        display: inline-block;
+        list-style: none;
+        margin: 2px 6px;
+      }
+      nav ul li a {
+        text-decoration: none;
+        color: #606163;
+        font-size: 14px;
+      }
+
+      .info {
+        margin-left: 5%;
+        margin-top: 6%;
+      }
+      .info h1 {
+        font-size: 28px;
+        color: #212121;
+        margin-bottom: 10px;
+      }
+      span {
+        color: #ff4321;
+      }
+      .info p {
+        color: #606163;
+        line-height: 20px;
+        font-size: 14px;
+      }
+      .info a {
+        background: #212121;
+        padding: 8px 14px;
+        text-decoration: none;
+        color: #a39292;
+        display: inline-block;
+        margin: 20px 0;
+        border-radius: 5px;
+        font-size: 14px;
+      }
+
+      .img-box {
+        width: 90%;
+        height: 40%;
+        position: absolute;
+        bottom: 60px;
+        left: 50%;
+        transform: translateX(-50%);
+      }
+
+      .img-box img {
+        max-height: 100%;
+        max-width: 100%;
+        position: absolute;
+        left: 50%;
+        bottom: 0;
+        transform: translateX(-50%);
+      }
+
+      .social-links {
+        margin-left: 5%;
+        position: absolute;
+        bottom: 15px;
+      }
+      .social-links a {
+        font-size: 22px;
+        color: #606163;
+        margin-right: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Phone Wrapper -->
+    <div class="phone">
+      <div class="hero">
+        <nav>
+          <img src="1-removebg-preview.png" class="logo" alt="" />
+          <ul>
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">ABOUT</a></li>
+            <li><a href="#">SERVICES</a></li>
+          </ul>
+        </nav>
+        <div class="info">
+          <h1>I'm <span>Amanuel</span> M.</h1>
+          <p>
+            I am a web developer and designer with x yrs experience. <br />
+            Worked on Fiverr, Upwork & more.
+          </p>
+          <a href="">More about me</a>
+        </div>
+        <div class="img-box">
+          <img
+            src="piclumen-1749486538453-removebg-preview.png"
+            alt=""
+            class="back-img"
+          />
+          <img src="leaves.png" alt="" class="main-img" />
+        </div>
+        <div class="social-links">
+          <a href=""> <i class="fab fa-linkedin-in"></i></a>
+          <a href=""> <i class="fab fa-behance"></i></a>
+          <a href=""> <i class="fab fa-dribbble"></i></a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
